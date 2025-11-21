@@ -136,3 +136,18 @@ ios/Pods/
 ios/.symlinks/
 android/app/src/debug/
 android/app/src/profile/
+
+# Your huge local folders
+.pb_data/
+.pb_migrations/
+n8n_data/
+caddy_data/
+ollama/
+build/
+*.pdf
+*.jpg
+*.png
+*.jpeg
+*.db
+*.sqlite*
+
