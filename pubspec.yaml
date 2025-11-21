@@ -1,0 +1,28 @@
+name: merchant_ai_pro
+description: Merchant AI Pro
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  file_picker: ^8.1.2
+  drift: ^2.20.0
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  image_picker: ^1.1.2
+  google_ml_kit: ^0.16.0   # ← REAL OCR (iOS + Android)
+  web_socket_channel: ^3.0.1   # ← REALTIME
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  drift_dev: ^2.20.0
+  build_runner: ^2.4.6
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
