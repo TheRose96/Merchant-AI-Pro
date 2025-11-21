@@ -117,26 +117,6 @@ app.*.symbols
 !**/ios/**/default.perspectivev3
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
 !/dev/ci/**/Gemfile.lock
-# Your local junk
-*.pdf
-*.jpg
-*.png
-*.jpeg
-*.mov
-*.mp4
-*.db
-*.sqlite*
-.pb_data/
-.pb_migrations/
-n8n_data/
-caddy_data/
-ollama/
-build/
-ios/Pods/
-ios/.symlinks/
-android/app/src/debug/
-android/app/src/profile/
-
 # Your huge local folders
 .pb_data/
 .pb_migrations/
